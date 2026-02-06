@@ -59,7 +59,7 @@ Output:
 
 root_agent = Agent(
     name="reporter_agent",
-    model="gemini-2.0-flash",
+    model="gemini-3-flash-preview",
     description="Formats a repo vulnerability JSON into a developer-friendly Markdown report.",
     instruction=REPORT_FORMATTER_INSTRUCTION,
     tools=[],

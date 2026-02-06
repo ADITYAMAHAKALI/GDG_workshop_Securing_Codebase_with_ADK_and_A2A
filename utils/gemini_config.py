@@ -107,7 +107,7 @@ vuln_analysis_model = genai.GenerativeModel(
 )
 
 report_formatter_model = genai.GenerativeModel(
-    "gemini-1.5-flash",
+    "gemini-3-flash-preview",
     system_instruction=REPORT_FORMATTER_SYSTEM_PROMPT,
     generation_config=TEXT_GENERATION_CONFIG,
 )

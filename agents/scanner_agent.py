@@ -43,7 +43,7 @@ def scan_repo(repo_url: str) -> dict:
 # ADK root agent: LLM + function tool
 root_agent = Agent(
     name="scanner_agent",
-    model="gemini-2.0-flash",
+    model="gemini-3-flash-preview",
     description=(
         "Agent that ingests a GitHub repository using gitingest and returns "
         "a JSON RepoDigest (summary, file tree, important files)."
